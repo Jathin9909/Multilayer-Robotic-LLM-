@@ -119,24 +119,6 @@ The overall workflow follows these steps:
 12. Place the object at the target location.
 13. Complete the task execution sequence.
 
-## Project Structure
-
-PR2-Cognitive-Robot-Simulation/
-│
-├── KIA.wbt
-│
-├── KIA1.wbt
-│
-├── pr2_cognitive_controller.py
-│
-├── README.md
-│
-├── favicon.ico
-│
-├── placeholder.svg
-│
-└── robots.txt
-
 File descriptions:
 
 - KIA.wbt – Webots simulation world file.
