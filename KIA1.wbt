@@ -1,0 +1,681 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Sofa.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/cabinet/protos/Cabinet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/plants/protos/BunchOfSunFlowers.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bedroom/protos/Bed.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/clearpath/pr2/protos/Pr2.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/animals/protos/Cat.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/humans/pedestrian/protos/Pedestrian.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/BathroomSink.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/Bathtube.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/Toilet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Door.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/mirror/protos/Mirror.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/fridge/protos/Fridge.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Desk.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/street_furniture/protos/TrashBin.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/paintings/protos/LandscapePainting.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Window.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/Sink.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/WaterBottle.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/HoneyJar.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/Can.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/BeerBottle.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/FruitBowl.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/Apple.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/Orange.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/oven/protos/Oven.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/HotPlate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/Worktop.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Cookware.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/BiscuitBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/CerealBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Plate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/telephone/protos/Telephone.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/JamJar.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.2757352218611479 -0.2546598630844564 -0.926886423225084 4.557564354258497
+  position 1.271071137532025 -5.431876258796265 6.864129748907884
+  exposure 1.5
+  follow "PR2(1)"
+  followType "None"
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+}
+Can {
+  hidden linearVelocity_0 0.0020419160428557163 -0.00960839345023052 8.457410833996079e-17
+  hidden angularVelocity_0 0.30262656536159027 0.06431231631041587 -5.638326605548352e-17
+  translation 3.6999781372316303 1.9324993011803349 0.03147532000000001
+  rotation -0.08701258254628623 -0.9549793969693117 -0.2836250374045911 -1.658388649754917
+  name "can(1)"
+}
+Plate {
+  translation 4.31031285133952 1.1288852391839488 0.7399696147924993
+  rotation -0.5714208278776183 -0.2367705294654682 0.7857594758221494 0.0005979365968146132
+}
+CerealBox {
+  translation 4.285087310380191 2.96162677355831 0.6897197177157558
+  rotation 0.025080425020723284 0.9993567872850992 -0.025631698889947863 1.5718278741984446
+}
+Cookware {
+  translation 4.206624544038419 3.4656984085256872 0.6600476122089668
+  rotation -0.010196074530051762 -0.030164827007883265 -0.99949293307945 0.03841722254337233
+}
+Worktop {
+  translation 4.07 3.48 0.6
+  rotation 0 0 1 -1.5707953071795862
+  name "worktop(2)"
+}
+Worktop {
+  translation 4.06 2.79 0.63
+  rotation 0 0 1 -1.5707953071795862
+  name "worktop(3)"
+}
+Worktop {
+  translation 4.5 3.48 0.6
+  rotation 0 0 1 -1.5707953071795862
+  name "worktop(1)"
+}
+HotPlate {
+  translation 4.01 3.43 0.63
+}
+Oven {
+  hidden position_0_0 -5.789459948638042e-07
+  hidden translation_1 0.2499999999999915 0 0.19000002894729975
+  hidden rotation_1 0 -1 0 5.786564302130838e-07
+  translation 4.26 0.74 0.779998
+  rotation 2.03993e-06 9.78128e-15 1 3.14159
+}
+Orange {
+  translation -2.200210954430875 2.222826449806847 0.7694660625550774
+  rotation -0.035406799580954496 -0.6122880766993161 -0.7898415471949335 1.5082329502548322
+  name "orange(1)"
+}
+Apple {
+  translation -2.100224454029956 2.221186919466375 0.769467518550497
+  rotation -0.30881219236162616 0.9328220486774085 0.1856826738015387 1.7372839015730566
+  name "apple(1)"
+}
+Orange {
+  translation -2.2080514601862657 2.1231347519254067 0.7695687265210704
+  rotation -0.5265917299464943 -0.03480581381346191 0.8494055010869316 0.7576249826415066
+}
+Apple {
+  translation -2.0936145499091645 2.1214060730085285 0.769570220993181
+  rotation 0.2840919099290557 0.665595910028157 -0.6901259821703938 1.4774663603408624
+}
+FruitBowl {
+  translation -2.1501433744855976 2.164717251770145 0.7097609876334025
+  rotation -0.06313587785607264 -0.0003613648248472537 -0.9980048749093394 0.016428787182794443
+}
+BeerBottle {
+  hidden linearVelocity_0 0.00014969365949315164 0.0003919151835520085 -9.821449553023081e-18
+  hidden angularVelocity_0 -0.012642405991108297 0.004828820359689096 2.3637877031714807e-05
+  translation 2.8873898361597914 1.1179797575905772 0.03081004512095161
+  rotation 0.2111508110117124 0.9662944623057119 -0.1472764309942741 1.5947552472687838
+}
+Can {
+  hidden linearVelocity_0 -0.006003237915564645 -0.0006896860498224957 1.2969714416789804e-16
+  hidden angularVelocity_0 0.021722395269999875 -0.18907835954534366 2.578716420701794e-16
+  translation -3.7142415867422813 -0.4830839843908165 0.03147532
+  rotation 0.2374791670637612 -0.6754391891916589 -0.6981300358205601 -2.826552239252775
+}
+HoneyJar {
+  translation 2.3577403058478708 0.09188734086105983 0.04945404673770611
+  rotation 0.0005352867812611134 -0.0007039470227117641 0.9999996089632491 1.289684161839628
+}
+WaterBottle {
+  translation 3.8280741990981184 1.0090615434763222 0.7833732423628929
+  rotation 0.09655299173886456 0.9923967777424498 0.07632925594211809 1.5779600107693363
+}
+Sink {
+  translation 4.41 4.29 0.65
+  name "sink(1)"
+}
+Window {
+  translation 0.419982 4.86 0
+  rotation 0 0 1 1.5708
+}
+LandscapePainting {
+  translation -4.73 1.63 1.74
+}
+Desk {
+  translation -2.21 1.52 0
+  name "desk(1)"
+}
+Fridge {
+  hidden position_0_0 -0.009978701089239426
+  hidden position_0_1 -0.008891671943595114
+  hidden rotation_1 0 0 -1 0.010154452687008883
+  hidden rotation_2 0 0 -1 0.008715920219495318
+  translation 2.5 0.0600008 0
+  rotation 0 0 1 1.5708
+}
+Mirror {
+  translation -2.53929 -4.75271 1.07
+  rotation 1 -7.00705e-08 -6.40013e-07 1.57079
+}
+Door {
+  hidden translation_5 0.009258710178703167 0.002512187634450269 4.107825191113079e-15
+  hidden rotation_5 0 0 -1 0.017340467326313922
+  translation -0.9 -3.53 0
+  position -0.017340467326307257
+}
+Wall {
+  translation -0.89 -4.47 0
+  name "wall(52)"
+}
+Toilet {
+  translation -2.27 -1.91 0
+  rotation 0 0 1 -1.5707953071795862
+}
+Bathtube {
+  translation -4.18 -3.14 0
+}
+BathroomSink {
+  translation -2.46612 -4.78 0.610695
+  rotation 9.05875e-07 3.69431e-07 -1 -1.5707953071795862
+}
+Pedestrian {
+  translation 4.00897 -2.12159 0.838077
+  rotation -0.7055802508664605 -0.06568432335381934 -0.7055792508661048 -2.9150353071795863
+}
+Wall {
+  translation -0.459999 -4.9 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(47)"
+}
+Wall {
+  translation -1.43 -4.91 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(48)"
+}
+Pr2 {
+  hidden linearVelocity_0 0.00010281214023222559 -8.239684952992841e-05 0.00011719497712952141
+  hidden angularVelocity_0 0.0009184709376941139 0.00017049988069501963 0.000425012608540183
+  hidden position_2_0 2.3563324448977848e-05
+  hidden position_2_1 2.360836263607326e-05
+  hidden position_2_2 2.7097877697634097e-05
+  hidden position_2_3 -2.5471741279671232e-05
+  hidden position_2_4 0.19867038683127114
+  hidden position_2_5 -4.0232416788756526e-10
+  hidden rotation_6 0 0 1 2.356333015995915e-05
+  hidden position_6_0 3658.9957289242698
+  hidden position_6_1 3697.135833194602
+  hidden linearVelocity_6 2.0293436009779083e-05 -0.00014225535584084273 0.00032145164017423567
+  hidden angularVelocity_6 0.0008996974165654068 0.00016865907655696326 0.0006656087685717321
+  hidden rotation_7 0 1 0 2.18188014575044
+  hidden linearVelocity_7 1.8379324622959641e-06 -0.00020213617145654116 0.000358984562126166
+  hidden angularVelocity_7 -0.0001868996504681029 0.00502723930455877 0.0006161892947059155
+  hidden rotation_8 0 1 0 2.6228725730052798
+  hidden linearVelocity_8 6.500584098325743e-05 -0.0001882379610514087 0.00027112365952495685
+  hidden angularVelocity_8 -0.00036223319383307936 0.0058141893258133025 0.0006082483998695689
+  hidden rotation_9 0 0 1 2.360836824109647e-05
+  hidden position_9_0 3447.220457712918
+  hidden position_9_1 3211.393425578907
+  hidden linearVelocity_9 0.00020219495379656763 -0.00010310712361209331 -8.126418234488037e-05
+  hidden angularVelocity_9 0.0008998638344240115 0.0001688710467280593 0.0006659592129901324
+  hidden rotation_10 0 0.9999999999999999 0 4.034909378504389
+  hidden linearVelocity_10 0.0001814402834941708 -0.00016208045835424057 -3.5692300447292604e-05
+  hidden angularVelocity_10 -0.0006852467061466477 0.0072643234058756175 0.0005940123864782414
+  hidden rotation_11 0 -1 0 5.597451697041049
+  hidden linearVelocity_11 0.0002447302666587563 -0.00014815238304638118 -0.0001235871203635582
+  hidden angularVelocity_11 -0.0008613353059439682 0.008054669662249835 0.0005860368382933484
+  hidden rotation_12 0 0 1 2.7097883519739576e-05
+  hidden position_12_0 2285.1807035452293
+  hidden position_12_1 2317.473379348804
+  hidden linearVelocity_12 -1.3574718855270177e-05 1.1831718531227885e-05 0.00030694075937707133
+  hidden angularVelocity_12 0.0009245115016075783 0.0001744283570264382 0.0006893148988697894
+  hidden rotation_13 0 -0.9999999999999999 0 1.8987482681401429
+  hidden linearVelocity_13 -6.927660211701787e-05 0.00011320403685132776 0.0003459903414693043
+  hidden angularVelocity_13 -0.0001470207907300989 0.005026143439089645 0.0006397677660342381
+  hidden rotation_14 0 0.9999999999999999 0 5.26118630671615
+  hidden linearVelocity_14 -3.846558130071683e-06 0.00012760811352971666 0.00025568425732397517
+  hidden angularVelocity_14 -0.00032877905024409487 0.005841916368328126 0.0006315327919933144
+  hidden rotation_15 0 0 -1 2.5471746989706318e-05
+  hidden position_15_0 2295.523617429035
+  hidden position_15_1 2327.1780783908202
+  hidden linearVelocity_15 0.00016850860186261014 4.998822644771552e-05 -9.578533245599239e-05
+  hidden angularVelocity_15 0.000946918339298035 0.0001742549336952867 0.00016200642000946866
+  hidden rotation_16 0 -1 0 4.122204998693793
+  hidden linearVelocity_16 0.00013576510682026014 0.00015738749377737618 -4.766136211383267e-05
+  hidden angularVelocity_16 -0.0006929680840720332 0.0075758899535347795 8.680840874457871e-05
+  hidden rotation_17 0 1 0 2.39951473437325
+  hidden linearVelocity_17 0.00015098413718791395 0.00016058958838741566 -0.00014008250266997268
+  hidden angularVelocity_17 -0.000735176785722959 0.007765412873435708 8.49211486943104e-05
+  hidden translation_18 -0.05 0 0.9383453868312714
+  hidden position_18_0 0.03251367767551764
+  hidden position_18_1 -0.02192786675123838
+  hidden position_18_2 6.48524152166015e-06
+  hidden position_18_3 6.8605709311799e-05
+  hidden linearVelocity_18 0.00025542922624995193 -0.0008989495400717741 0.00010833652817222457
+  hidden angularVelocity_18 0.000966386385518478 0.00019252342986319948 0.000688727746495872
+  hidden rotation_23 0 0 1 0.03251367767552428
+  hidden position_23_0 0.00017188707906692078
+  hidden linearVelocity_23 0.00032390320726143713 -0.0012503085798447687 0.00011012972751759317
+  hidden angularVelocity_23 0.003124641710402918 0.0001548517576432215 -0.050413618530976353
+  hidden rotation_24 0 1 0 0.00017188707952613922
+  hidden linearVelocity_24 0.001248452071473915 -0.005715244656882418 0.00015325216001177712
+  hidden angularVelocity_24 0.003118008178750976 0.0001540649953665029 -0.05033381001135785
+  hidden rotation_38 0 -0.9999999999999999 0 0.02192786675124508
+  hidden linearVelocity_38 0.0002848075210615341 -0.0010616142565294255 0.00011258742551926117
+  hidden angularVelocity_38 0.000966385872578952 0.00019252250313130752 0.0006887272128645798
+  hidden rotation_41 0 0 1 6.485275698574161e-06
+  hidden position_41_0 1.3500213985066158
+  hidden linearVelocity_41 0.000365816772345723 -0.000836950250370003 -8.54673829850953e-05
+  hidden angularVelocity_41 0.001021822532251637 0.0002117274263145841 0.0007930884183359558
+  hidden rotation_42 0 1 0 1.3500213985066158
+  hidden position_42_0 -3.635374279895896e-06
+  hidden linearVelocity_42 0.00033732866752683363 -0.000739117449156536 -9.359066418956762e-05
+  hidden angularVelocity_42 0.00107963653824708 0.00022239362634860347 0.0008940243452285265
+  hidden rotation_43 -0.9999999999999999 0 0 3.6353947358081355e-06
+  hidden linearVelocity_43 0.00032562949474649553 -0.0007153283288339794 -0.00010343524972239364
+  hidden angularVelocity_43 0.0011340683667174691 0.00024037854874910946 0.0010013078582170006
+  hidden position_44_0 -2.2000037669057066
+  hidden rotation_45 0 -1 0 2.2000037669057066
+  hidden position_45_0 -0.0006240222467097069
+  hidden linearVelocity_45 0.00020307200294084727 -0.0001533329937663825 -0.00011675249954564413
+  hidden angularVelocity_45 0.001181895912746187 0.00025398897221793384 0.0010997810279924508
+  hidden rotation_46 -1 0 0 0.0006240222463591942
+  hidden linearVelocity_46 0.00019821895016967388 -0.00016102345738665193 -0.00012641825738409924
+  hidden angularVelocity_46 0.0012751161816341359 0.0002777264906698598 0.0012557933509371125
+  hidden position_47_0 -0.16685147229164474
+  hidden rotation_48 0 -1 0 0.16685147229164343
+  hidden position_48_0 0.001395282145678656
+  hidden linearVelocity_48 0.0002048892219711751 -0.00020334710429424662 -0.0001230594054203981
+  hidden angularVelocity_48 0.0013267505018420877 0.00029142210466607236 0.0013515238752227032
+  hidden rotation_49 1 0 0 0.0013952821456518084
+  hidden linearVelocity_49 0.0001011340984948965 0.0002581699331408068 -0.00012734733095474764
+  hidden angularVelocity_49 -0.026809264855207328 -0.006505633284122304 -0.05002794217367609
+  hidden position_50_0 6.0497825797637e-05
+  hidden position_50_1 0.5000000442640897
+  hidden position_50_2 0.5000007443752184
+  hidden translation_56 0.16834049782579766 0 0
+  hidden linearVelocity_56 0.00022282873846639464 -0.0002894444600719824 -0.00012134706933637472
+  hidden angularVelocity_56 -0.026809247688621696 -0.006505629160237175 -0.05002791037169588
+  hidden rotation_57 0 0 0.9999999999999999 0.5000000442640894
+  hidden position_57_0 0.4999999999992162
+  hidden linearVelocity_57 0.0007023730092404319 -0.00013559803358900556 -0.00039832631562613407
+  hidden angularVelocity_57 -0.02680902288943953 -0.006505589684758065 -0.05002807021782357
+  hidden rotation_58 0 0 -1 0.499999999999216
+  hidden linearVelocity_58 0.003062994849932617 0.00034055902572910156 -0.0017252509566749305
+  hidden angularVelocity_58 -0.026809022799430975 -0.006505589444129253 -0.05002806994931498
+  hidden rotation_59 0 0 -1 0.5000007443752181
+  hidden position_59_0 0.5000000756109193
+  hidden linearVelocity_59 -0.00027310847599071835 -0.00034935523110479007 0.00015223739224921886
+  hidden angularVelocity_59 -0.0267913600961769 -0.006501119652961882 -0.04999657583107765
+  hidden rotation_60 0 0 1 0.5000000756109196
+  hidden position_60_0 8.711683109715275e-08
+  hidden linearVelocity_60 -0.0026152774069240223 -0.0009042474144778563 0.0014794963228612242
+  hidden angularVelocity_60 -0.026774794299629708 -0.006497062331886887 -0.049964532867448425
+  hidden translation_61 0 8.711683109715275e-08 0
+  hidden linearVelocity_61 -0.00261353050683764 -0.0009041603482324478 0.0014785714360120899
+  hidden angularVelocity_61 -0.02675762186758348 -0.006492870902806182 -0.0499328401786301
+  hidden rotation_65 0 0 1 6.860570996574292e-05
+  hidden position_65_0 1.3500253861215552
+  hidden linearVelocity_65 0.00013371928394641328 -0.0009098916281693285 0.00028684993626074573
+  hidden angularVelocity_65 0.001000713355645893 0.00020927750835905787 0.001446939420836347
+  hidden rotation_66 0 1 0 1.3500253861215552
+  hidden position_66_0 2.046319301020068e-05
+  hidden linearVelocity_66 0.00010721069214878308 -0.000769756014589959 0.00028436576211708056
+  hidden angularVelocity_66 0.0010667293270237531 0.00021239878091262266 0.0015324424486276532
+  hidden rotation_67 1 0 0 2.0463195598740523e-05
+  hidden linearVelocity_67 0.00011118874345861472 -0.0007676140709964712 0.00028080734916428044
+  hidden angularVelocity_67 0.0010738653495211649 0.00021790734798479697 0.0018303897446899826
+  hidden position_68_0 -2.199992348831637
+  hidden rotation_69 0 -1 0 2.199992348831637
+  hidden position_69_0 -0.0001253275499129345
+  hidden linearVelocity_69 -3.7486252961403905e-06 -0.00016633895823728347 0.00027588365738643445
+  hidden angularVelocity_69 0.0011380304554133168 0.0002310082340918393 0.0019159272991168632
+  hidden rotation_70 -1 0 0 0.00012532755012781638
+  hidden linearVelocity_70 2.4480029647590494e-06 -0.00018552752002157783 0.00027393209968712965
+  hidden angularVelocity_70 0.0013176840160445877 0.0002753920336388394 0.002149285060814058
+  hidden position_71_0 -0.04711843103567956
+  hidden rotation_72 0 -1 0 0.04711843103568189
+  hidden position_72_0 0.01780277190731149
+  hidden linearVelocity_72 -2.8033892439479454e-05 -7.396472133399354e-05 0.0002778296297845662
+  hidden angularVelocity_72 0.0013812877604857028 0.00029209026390317915 0.0022361366412724025
+  hidden rotation_73 0.9999999999999999 0 0 0.017802771907301645
+  hidden linearVelocity_73 -0.00010031788610088346 0.00023144933485668925 0.00027716095493995706
+  hidden angularVelocity_73 -0.01913525474293809 -0.0045710808289804086 -0.026516234110076642
+  hidden position_74_0 0.00011475597660949799
+  hidden position_74_1 0.5000000467295361
+  hidden position_74_2 0.499999409877376
+  hidden translation_79 0.16839475597660952 0 0
+  hidden position_79_0 5.927613730807601e-10
+  hidden linearVelocity_79 -3.659352804078178e-05 -4.578022339679304e-05 0.00027896897718857804
+  hidden angularVelocity_79 -0.019135231350483013 -0.0045710749094657836 -0.02651620257053365
+  hidden linearVelocity_80 -3.659064007426969e-05 -4.5780957740964354e-05 0.0002789666426281192
+  hidden angularVelocity_80 -0.019135229386463212 -0.004571073762417773 -0.026516199687181635
+  hidden rotation_81 0 0 0.9999999999999999 0.5000000467295365
+  hidden position_81_0 0.5000000000050954
+  hidden linearVelocity_81 0.0002275876248351785 -1.5940687172613273e-07 8.045464571802263e-05
+  hidden angularVelocity_81 -0.019134999886226002 -0.004571027717974713 -0.026516415329301962
+  hidden rotation_82 0 0 -1 0.5000000000050955
+  hidden linearVelocity_82 0.0014643337284207902 0.00030835280908929845 -0.0008651988687995536
+  hidden angularVelocity_82 -0.019134999699056722 -0.0045710274561983535 -0.026516415131789733
+  hidden rotation_83 0 0 -0.9999999999999999 0.49999940987737573
+  hidden position_83_0 0.5000005410278113
+  hidden linearVelocity_83 -0.00028620982388207253 -0.00012241260254522616 0.0004722439367797808
+  hidden angularVelocity_83 -0.01912228018939543 -0.004567745267315222 -0.02648120565662551
+  hidden rotation_84 0 0 1 0.500000541027811
+  hidden position_84_0 -3.836593230203798e-09
+  hidden linearVelocity_84 -0.0015302020421336764 -0.0004028340985406309 0.0014188459964189512
+  hidden angularVelocity_84 -0.019106140361489964 -0.004563863434044085 -0.026448685496407026
+  hidden translation_85 0 -3.836593230203798e-09 0
+  hidden linearVelocity_85 -0.0015281829487685478 -0.0004029596245690326 0.0014173509859615463
+  hidden angularVelocity_85 -0.019085013254450618 -0.004558788837732013 -0.026419926572228636
+  hidden linearVelocity_89 0.00023342816408319353 -0.0007870089955162097 0.00011762743693913081
+  hidden angularVelocity_89 0.0009184705591563663 0.00017049981790286564 0.0004250120794357818
+  translation 3.222114459503499 2.1926416640114943 -0.027760734784333725
+  rotation -0.023807046093305365 -0.18804651757320734 0.9818715454604542 0.22344300308071224
+  name "PR2(1)"
+  controller "pr2_cognitive_controller"
+  supervisor TRUE
+}
+Telephone {
+  translation -2.12 1.32 0.66
+}
+Wall {
+  translation 0.532303 -4.93469 0
+  rotation 0 0 -1 1.5708
+  name "wall(49)"
+}
+Wall {
+  translation 2.39 -4.9 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(50)"
+}
+Wall {
+  translation 1.53 -4.91 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(51)"
+}
+Wall {
+  translation -3.39999 -4.92 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(44)"
+}
+Wall {
+  translation -4.95 -4.52 0
+  rotation 0 0 1 1.01459e-06
+  name "wall(42)"
+}
+Wall {
+  translation -4.37 -4.94 0
+  rotation 0 0 1 1.5708
+  name "wall(43)"
+}
+Wall {
+  translation 3.38 -4.9 0
+  rotation 0 0 1 1.5708
+  name "wall(41)"
+}
+Wall {
+  translation 4.33 -4.89 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(40)"
+}
+Wall {
+  translation 4.92 -4.5 0
+  name "wall(36)"
+}
+Wall {
+  translation 4.91 -0.8 0
+  name "wall(35)"
+}
+Wall {
+  translation -4.89 4.39 0
+  name "wall(34)"
+}
+Wall {
+  translation -4.9 -0.82 0
+  name "wall(33)"
+}
+Wall {
+  translation -4.91 1.17 0
+  name "wall(29)"
+}
+Wall {
+  translation -4.9 0.18 0
+  name "wall(30)"
+}
+Wall {
+  translation -4.88 2.14 0
+  name "wall(31)"
+}
+Wall {
+  translation -4.9 3.07 0
+  name "wall(32)"
+}
+Wall {
+  translation -4.92 4.01 0
+  name "wall(25)"
+}
+Wall {
+  translation -4.37156 4.86518 0
+  rotation 0 0 1 1.5708
+  name "wall(26)"
+}
+Wall {
+  translation -3.35 4.84 0
+  rotation 0 0 1 1.5708
+  name "wall(27)"
+}
+Wall {
+  translation -2.38932 4.83931 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(28)"
+}
+Wall {
+  translation -1.43 4.86 0
+  rotation 0 0 1 1.5708
+  name "wall(24)"
+}
+Wall {
+  translation 2.29 4.91 0
+  rotation 0 0 1 1.5708
+  name "wall(22)"
+}
+Wall {
+  translation 1.32999 4.89 0
+  rotation 0 0 1 1.5708
+  name "wall(21)"
+}
+Wall {
+  translation 4.28 4.92 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(18)"
+}
+Wall {
+  translation 4.86 4.04 -2.28078e-05
+  rotation 0 1 0 4.692820414042842e-06
+  name "wall(16)"
+}
+Wall {
+  translation 4.85 3.1 0
+  name "wall(15)"
+}
+Wall {
+  translation 4.86 2.1 -4.22351e-07
+  rotation 1 0 0 4.692820414042842e-06
+  name "wall(14)"
+}
+Wall {
+  translation 4.86 1.2 0
+  name "wall(13)"
+}
+Wall {
+  translation -4.91 -3.86 0
+  name "wall(11)"
+}
+Wall {
+  translation -4.91 -2.89 0
+  name "wall(10)"
+}
+Wall {
+  translation -4.9 -1.94 0.01
+  rotation 0 0 1 3.14159
+  name "wall(9)"
+}
+Wall {
+  translation 3.38 -0.35 0
+  rotation 0 0 1 1.5708
+  name "wall(8)"
+}
+Bed {
+  translation 3.61 -2.58 0
+  rotation 0 0 1 3.14159
+}
+Wall {
+  translation -0.96 -2.76 0
+  name "wall(7)"
+}
+Wall {
+  translation -1.52 -1.39 0
+  rotation 0 0 1 1.5708
+  name "wall(6)"
+}
+Wall {
+  translation -2.50999 -1.39 0
+  rotation 0 0 1 1.5708
+  name "wall(5)"
+}
+Wall {
+  translation -3.47 -1.39 0
+  rotation 0 0 -1 1.5708
+  name "wall(4)"
+}
+Wall {
+  translation -4.48 -1.4 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(3)"
+}
+BunchOfSunFlowers {
+  translation -3.86 -1.14 0
+  name "bunch of sunflowers(1)"
+}
+BunchOfSunFlowers {
+  translation -4.16 4.63 0
+}
+Sofa {
+  translation -3.97 1.81 0
+  name "sofa(1)"
+}
+Wall {
+  translation -0.939989 -1.79 -4.85723e-17
+  rotation -0.01854570025433118 -2.914190039964487e-08 0.9998280137113961 -5.307179586466759e-06
+  name "wall(2)"
+}
+Sofa {
+  translation -3.97 0 0
+}
+Wall {
+  translation 2.46 -0.37 0
+  rotation 0 0 1 1.5708
+  name "wall(1)"
+}
+Wall {
+  translation 4.37 -0.35 0
+  rotation 0 0 1 -1.5707953071795862
+}
+Cabinet {
+  hidden position_6_0 0.0007171587793033269
+  hidden translation_7 -0.00016565000707566757 -6.894454712691456e-08 0
+  hidden rotation_7 0 0 1 0.0008324120704672493
+  hidden position_10_0 -0.0006096928660434888
+  hidden translation_11 -0.00011970331906172447 4.235556219644998e-08 0
+  hidden rotation_11 0 0 -1 0.0007076754870865418
+  hidden position_14_0 -9.555124310745532e-40
+  hidden translation_15 0.021633116395660706 0 0
+  hidden position_22_0 -9.55512430933719e-40
+  hidden translation_23 0.0183725531738044 0 0
+  hidden position_30_0 -9.555124310768553e-40
+  hidden translation_31 0.021633116395662927 0 0
+  hidden position_38_0 -1.9885003035718337e-39
+  hidden translation_39 0.23699901835022727 0 0
+  translation 4.88999 -0.93 0
+  rotation 0 0 1 3.14159
+}
+Sofa {
+  translation -4 3.52 -0.04
+  name "sofa(2)"
+}
+Wall {
+  translation 4.86 0.24 0
+  name "wall(12)"
+}
+Wall {
+  translation 4.89 4.52 -2.29501e-05
+  rotation 2.346409999993541e-06 5.625409999984515e-15 0.9999999999972473 -3.1415853071795863
+  name "wall(17)"
+}
+Wall {
+  translation 3.26999 4.92 0
+  rotation 0 0 1 1.5708
+  name "wall(19)"
+}
+Wall {
+  translation 4.91 -3.54 0
+  name "wall(37)"
+}
+Wall {
+  translation 4.93 -2.57 0
+  name "wall(38)"
+}
+Wall {
+  translation 4.91 -1.58 0
+  name "wall(39)"
+}
+Wall {
+  translation -2.41997 -4.91 0
+  rotation 0 0 1 1.5708
+  name "wall(45)"
+}
+Cat {
+  translation 3.44 -2.73 0.67
+  rotation 0 0 1 -2.8797953071795863
+}
+Desk {
+  translation -2.22 2.72 0
+}
+TrashBin {
+  translation 4.1 0.05 -1.67277e-05
+  rotation 0 1 0 4.07987e-06
+}
+Door {
+  hidden translation_5 0.19760868137317772 0.02053951755425848 1.3211653993039363e-14
+  hidden rotation_5 0 0 -1 0.3997438253134933
+  translation -0.45857 4.87064 -0.03
+  rotation 0 0 1 1.57079
+  name "door(1)"
+  position -0.39974382531349334
+}
+Table {
+  translation 4.04 1.31 0
+}
+Worktop {
+  translation 4.5 2.79 0.62
+  rotation 0 0 1 -1.5707953071795862
+}
+BiscuitBox {
+  translation 4.078306475251186 2.787605870017118 0.6598430400238757
+  rotation -9.263411968993685e-17 1.2096770570137694e-16 1 1.0255730869565842
+}
+JamJar {
+  translation 3.8328583764751194 1.6495266341795392 0.7394490606942982
+  rotation 0.00013027803807695928 -0.0011025007412978412 0.9999993837596842 0.9882140737448379
+}
